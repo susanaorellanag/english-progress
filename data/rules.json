@@ -1,0 +1,16 @@
+[
+{"date": "2026-09-10", "rule": "Recast at normal speed, then stop and wait for me"},
+{"date": "2026-09-12", "rule": "Put the phrase to repeat at the end of the turn"},
+{"date": "2026-09-14", "rule": "Private mode, and never correct Spanish names"},
+{"date": "2026-09-21", "rule": "When I read aloud: short chunks, 2 or 3 corrections"},
+{"date": "2026-09-27", "rule": "Casual flow, American English only"},
+{"date": "2026-10-08", "rule": "Keep correcting me in deep conversations too"},
+{"date": "2026-10-26", "rule": "Correct me more"},
+{"date": "2026-10-28", "rule": "Quick-reference mode during class: short answers"},
+{"date": "2026-11-08", "rule": "Same sound flagged 3 times = audio problem, move on"},
+{"date": "2026-11-11", "rule": "Honest assessments, never generous ones; always answer in English"},
+{"date": "2026-11-23", "rule": "No commentary on clean repetitions; a fresh theory sentence each time"},
+{"date": "2026-11-24", "rule": "No \"clean\" between reps; mix rounds"},
+{"date": "2026-11-26", "rule": "Keep my jokes and my voice when you recast me"},
+{"date": "2026-11-27", "rule": "Wrap-ups every Monday, Wednesday and Friday"}
+]

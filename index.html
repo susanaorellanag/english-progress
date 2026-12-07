@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Summer × José: English progress</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📈</text></svg>">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+</head>
+<body>
+<div class="sx">
+  <svg class="sx-sprite" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="sx-rough" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="2.4"/></filter>
+      <symbol id="ic-car" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 40 L12 28 Q14 22 20 22 L42 22 Q48 22 51 28 L56 40 Q58 41 58 44 L58 47 L6 47 L6 44 Q6 41 8 40 Z"/><path d="M15 31 L19 25 L30 25 L30 32 Z M35 25 L44 25 L48 32 L35 32 Z"/><circle cx="18" cy="48" r="6" fill="var(--paper)"/><circle cx="46" cy="48" r="6" fill="var(--paper)"/></g></symbol>
+      <symbol id="ic-pot" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 28 H52 V45 Q52 54 43 54 H21 Q12 54 12 45 Z"/><path d="M8 28 H56 M5 33 H12 M52 33 H59"/><path d="M26 23 Q32 19 38 23"/><path class="sx-steam" d="M24 15 Q20 11 24 6 M32 15 Q28 11 32 6 M40 15 Q36 11 40 6"/></g></symbol>
+      <symbol id="ic-bowl" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 30 H56 Q54 50 32 52 Q10 50 8 30 Z"/><path d="M22 57 H42"/><path class="sx-steam" d="M24 24 Q20 19 24 13 M32 24 Q28 19 32 13 M40 24 Q36 19 40 13"/></g></symbol>
+      <symbol id="ic-book" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M32 18 Q22 12 8 14 V50 Q22 48 32 54 Q42 48 56 50 V14 Q42 12 32 18 Z"/><path d="M32 18 V54"/><path d="M14 23 Q20 22 26 25 M14 31 Q20 30 26 33 M38 25 Q44 22 50 23 M38 33 Q44 30 50 31"/></g></symbol>
+      <symbol id="ic-cup" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 24 H44 V42 Q44 52 34 52 H22 Q12 52 12 42 Z"/><path d="M44 28 Q54 28 54 35 Q54 43 44 42"/><path d="M8 57 H50"/><path class="sx-steam" d="M22 18 Q18 13 22 7 M32 18 Q28 13 32 7"/></g></symbol>
+      <symbol id="ic-bed" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 50 V18 M6 36 H58 V50 M6 44 H58"/><path d="M10 36 V31 Q10 27 16 27 H23 Q27 27 27 31 V36"/><path d="M30 36 V30 H51 Q58 30 58 36"/></g></symbol>
+      <symbol id="ic-bird" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 30 Q14 16 30 32 Q42 14 60 22"/></g></symbol>
+      <symbol id="ic-bubble" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 12 H54 Q58 12 58 16 V40 Q58 44 54 44 H28 L17 55 V44 H10 Q6 44 6 40 V16 Q6 12 10 12 Z"/><path d="M17 24 H47 M17 32 H38"/></g></symbol>
+      <symbol id="ic-scissors" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="46" r="7"/><circle cx="15" cy="18" r="7"/><path d="M21 42 L56 14 M21 22 L56 50"/></g></symbol>
+      <symbol id="ic-tv" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 16 H56 V47 H8 Z"/><path d="M24 57 H40 M32 47 V57"/><path d="M28 25 L40 32 L28 39 Z"/></g></symbol>
+      <symbol id="ic-house" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 31 L32 10 L57 31"/><path d="M14 26 V55 H50 V26"/><path d="M27 55 V40 H37 V55"/></g></symbol>
+      <symbol id="ic-moon" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M38 8 Q20 13 21 33 Q22 52 42 56 Q20 61 12 43 Q5 24 21 12 Q29 7 38 8 Z"/><path d="M46 17 L48 22 L53 23 L48 25 L46 30 L44 25 L39 23 L44 22 Z"/></g></symbol>
+      <symbol id="ic-pencil" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 49 L10 56 L17 53 L53 17 L47 11 Z"/><path d="M43 15 L49 21"/><path d="M24 57 H56"/></g></symbol>
+      <symbol id="ic-shirt" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 L9 18 L14 29 L20 26 V55 H44 V26 L50 29 L55 18 L42 10 Q32 19 22 10 Z"/></g></symbol>
+      <symbol id="ic-sun" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="11"/><path d="M32 5 V14 M32 50 V59 M5 32 H14 M50 32 H59 M13 13 L19 19 M45 45 L51 51 M13 51 L19 45 M45 19 L51 13"/></g></symbol>
+      <symbol id="ic-env" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 16 H57 V49 H7 Z"/><path d="M7 16 L32 36 L57 16"/></g></symbol>
+      <symbol id="ic-dots" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"><path d="M14 32 h1 M32 32 h1 M50 32 h1"/></g></symbol>
+      <symbol id="ic-check" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 34 L24 50 L56 12"/></g></symbol>
+    </defs>
+  </svg>
+
+  <header class="sx-hero" id="top">
+    <span class="sx-doodle sx-float sx-pink" style="--s:58px;left:4%;top:6%;--r:-8deg"><svg viewBox="0 0 64 64" style="filter:url(#sx-rough)"><use href="#ic-sun"/></svg></span>
+    <span class="sx-doodle sx-float" style="--s:62px;right:5%;top:8%;--d:8s;--r:6deg"><svg viewBox="0 0 64 64" style="filter:url(#sx-rough)"><use href="#ic-car"/></svg></span>
+    <span class="sx-doodle sx-float" style="--s:52px;left:9%;bottom:4%;--d:9s;--dl:-2s"><svg viewBox="0 0 64 64" style="filter:url(#sx-rough)"><use href="#ic-pot"/></svg></span>
+    <span class="sx-doodle sx-float" style="--s:54px;right:10%;bottom:2%;--d:6.5s;--r:-6deg"><svg viewBox="0 0 64 64" style="filter:url(#sx-rough)"><use href="#ic-book"/></svg></span>
+    <span class="sx-doodle sx-fly sx-pink" style="--s:34px;left:0;top:30%"><svg viewBox="0 0 64 64"><use href="#ic-bird"/></svg></span>
+    <span class="sx-doodle sx-fly" style="--s:24px;left:0;top:22%;--dl:-6s"><svg viewBox="0 0 64 64"><use href="#ic-bird"/></svg></span>
+    <span class="sx-doodle sx-fly" style="--s:28px;left:0;top:44%;--dl:-11s"><svg viewBox="0 0 64 64"><use href="#ic-bird"/></svg></span>
+    <span class="sx-badge" data-draw="badge">—</span>
+    <h1>English <b>progress</b></h1>
+    <p class="sx-script">Summer <span class="sx-x">×</span> José, a practice notebook</p>
+    <p class="sx-lead" data-draw="lead">—</p>
+    <nav class="sx-nav">
+      <a href="#practice">How I practice</a>
+      <a href="#grammar">Grammar</a>
+      <a href="#phrases">My phrases</a>
+      <a href="#wrapups">Keep working on</a>
+      <a href="#words">Vocabulary</a>
+      <a href="#jose">For class</a>
+    </nav>
+  </header>
+
+  <section id="kpis" class="sx-kpis sx-reveal">
+    <div class="sx-box sx-kpi" id="k-practice">
+      <div class="sx-k-label">Practice sessions</div>
+      <div class="sx-k-num dash-skeleton" data-draw="k-practice">—</div>
+      <p class="sx-k-delta">plus <span data-draw="k-other">—</span> lookups and setup chats</p>
+    </div>
+    <div class="sx-box sx-kpi" id="k-days">
+      <div class="sx-k-label">Days with Summer</div>
+      <div class="sx-k-num dash-skeleton" data-draw="k-days">—</div>
+      <p class="sx-k-delta">since September 10</p>
+    </div>
+    <div class="sx-box sx-kpi" id="k-words">
+      <div class="sx-k-label">Words and phrases</div>
+      <div class="sx-k-num dash-skeleton" data-draw="k-words">—</div>
+      <p class="sx-k-delta"><span data-draw="k-owned">—</span> marked "I use it"</p>
+    </div>
+    <div class="sx-box sx-kpi" id="k-grammar">
+      <div class="sx-k-label">Grammar level, out of 4</div>
+      <div class="sx-k-num sx-hot dash-skeleton" data-draw="k-grammar">—</div>
+      <p class="sx-k-delta">started at <span data-draw="k-grammar0">—</span>, average of 6 areas</p>
+    </div>
+  </section>
+
+  <section id="practice" class="sx-reveal">
+    <div class="sx-head">
+      <span class="sx-ico sx-wobble"><svg viewBox="0 0 64 64" style="filter:url(#sx-rough)"><use href="#ic-sun"/></svg></span>
+      <h2>How I practice</h2>
+      <p>with Summer, day by day</p>
+    </div>
+    <div class="sx-legend">
+      <span><i class="sx-dot"></i>Practice</span>
+      <span><i class="sx-dot sx-f"></i>Quick lookup</span>
+      <span><i class="sx-dot sx-o"></i>Setup and docs</span>
+    </div>
+    <div class="sx-chart" id="calendar" data-draw="calendar"></div>
+    <p class="sx-note">every dot is a day, bigger dots mean more conversations. Tap one!</p>
+    <h3 class="sx-sub">Practice sessions per week</h3>
+    <div class="sx-chart" id="weekly" data-draw="weekly"></div>
+    <div class="sx-two">
+      <div id="where">
+        <h3 class="sx-sub">Where I was</h3>
+        <div class="sx-places" data-draw="contexts"></div>
+        <h3 class="sx-sub" style="margin-top:24px">What we talked about</h3>
+        <div class="sx-chips" data-draw="topics"></div>
+      </div>
+      <div id="rules">
+        <h3 class="sx-sub">How we work together</h3>
+        <ul class="sx-rules" data-draw="rules"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="grammar" class="sx-reveal">
+    <div class="sx-head">
+      <span class="sx-ico sx-wobble"><svg viewBox="0 0 64 64" style="filter:url(#sx-rough)"><use href="#ic-pencil"/></svg></span>
+      <h2>How I'm doing in grammar</h2>
+      <p>1 recognize, 2 repeat, 3 build it myself, 4 natural</p>
+    </div>
+    <div class="sx-legend" data-draw="area-legend"></div>
+    <div class="sx-chart" id="levels-chart" data-draw="levels"></div>
+    <p class="sx-note">Summer's reading after each session. Pick an area to follow its line.</p>
+    <h3 class="sx-sub">Where I am now</h3>
+    <div class="sx-tablewrap">
+      <table class="sx-table">
+        <thead>
+          <tr>
+            <th>Area</th>
+            <th>Summer says</th>
+            <th>José says</th>
+            <th>Started at</th>
+            <th>Latest evidence</th>
+          </tr>
+        </thead>
+        <tbody data-draw="areas-table"></tbody>
+      </table>
+    </div>
+    <p class="sx-note">José's column is ready for him to calibrate.</p>
+  </section>
+
+  <div class="sx-filter" id="period-filter">
+    <label for="sx-period">Period</label>
+    <select class="dash-select" id="sx-period" data-draw="period" aria-label="Period"></select>
+  </div>
+
+  <section id="phrases" class="sx-reveal">
+    <div class="sx-head">
+      <span class="sx-ico sx-wobble"><svg viewBox="0 0 64 64" style="filter:url(#sx-rough)"><use href="#ic-bubble"/></svg></span>
+      <h2>My phrases</h2>
+      <p>the ones that came out right, and the ones we fixed</p>
+    </div>
+    <div class="sx-filter">
+      <label for="sx-pkind">Show</label>
+      <select class="dash-select" id="sx-pkind" aria-label="Show">
+        <option value="">All phrases</option>
+        <option value="win">Came out right</option>
+        <option value="fixed">We fixed it</option>
+      </select>
+      <label for="sx-parea">Area</label>
+      <select class="dash-select" id="sx-parea" data-draw="parea" aria-label="Area"></select>
+    </div>
+    <p class="sx-count" data-draw="phrases-count">—</p>
+    <div class="sx-grid" data-draw="phrases"></div>
+  </section>
+
+  <section id="wrapups" class="sx-reveal">
+    <div class="sx-head">
+      <span class="sx-ico sx-wobble"><svg viewBox="0 0 64 64" style="filter:url(#sx-rough)"><use href="#ic-env"/></svg></span>
+      <h2>Keep working on</h2>
+      <p>one envelope per wrap-up, newest first</p>
+    </div>
+    <div data-draw="wrapups"></div>
+  </section>
+
+  <section id="words" class="sx-reveal">
+    <div class="sx-head">
+      <span class="sx-ico sx-wobble"><svg viewBox="0 0 64 64" style="filter:url(#sx-rough)"><use href="#ic-book"/></svg></span>
+      <h2>Vocabulary</h2>
+      <p>tick "I use it" when it comes out without thinking</p>
+    </div>
+    <div class="sx-filter">
+      <label for="sx-vcat">Topic</label>
+      <select class="dash-select" id="sx-vcat" data-draw="vcat" aria-label="Topic"></select>
+      <label for="sx-vshow">Show</label>
+      <select class="dash-select" id="sx-vshow" aria-label="Show">
+        <option value="">All words</option>
+        <option value="learning">Still learning</option>
+        <option value="mine">I use it</option>
+      </select>
+      <input class="sx-search" id="sx-q" type="search" placeholder="Search a word" aria-label="Search a word">
+    </div>
+    <p class="sx-count" data-draw="vocab-count">—</p>
+    <p class="sx-note">Your ticks are saved in this browser only.</p>
+    <p class="sx-unsaved" hidden>That change wasn't saved in this browser.</p>
+    <div class="sx-grid" data-draw="vocab"></div>
+  </section>
+
+  <details class="sx-box sx-fold" id="jose">
+    <summary>For class with José</summary>
+    <p class="sx-note">Items Susana approved for class. Change the status after you go over one together (saved in this browser only).</p>
+    <p class="sx-unsaved" hidden>That change wasn't saved in this browser.</p>
+    <div class="sx-tablewrap">
+      <table class="sx-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Item</th>
+            <th>Note</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody data-draw="jose-table"></tbody>
+      </table>
+    </div>
+  </details>
+
+  <p class="sx-foot"><span class="sx-script">a note on privacy</span>This page shows only what happened in public sessions: language patterns, topics and phrases. Sessions Susana marked private count as dots in the calendar, but their content stays out. Grammar levels are Summer's reading of the sessions and the written wrap-ups, not a test. Dates come from when each conversation was last active, so a few may be off by a day.</p>
+</div>
+
+<script src="dash.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
